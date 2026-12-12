@@ -1,0 +1,6 @@
+{
+  "name": "F & Y Studio NOVEL",
+  "description": "Професійна студія для створення, планування та візуалізації нелінійних сценаріїв візуальних новел",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
